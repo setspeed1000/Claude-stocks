@@ -212,6 +212,7 @@ CFOU,BetaProSPTSXFin 2xBl
 SLVD,BetaPro Slvr -2DlyBr
 SLVU,BetaPro Slvr 2xDlyBl
 BOIL,Beyond Oil Ltd
+BGG,BG Gold Corporation
 BNK,Big BancSplt Corp A
 BNK.PR.A,Big BancSplt Corp Pr
 PRM,Big Pharma Split A
@@ -515,32 +516,31 @@ BBBB,Br Wl Sq Inv Grd C E
 BBBB.U,Br Wl Sq In Gd C E U
 BAM,Brookfld AstMgt LV A
 BBUC,Brookfld Bus Corp A
-BN,Brookfield Corp A LV
-BN.PF.A,Brookfld Corp. Pr 32
-BN.PF.B,Brookfld Corp. Pr 34
-BN.PF.C,Brookfld Corp. Pr 36
-BN.PF.D,Brookfld Corp. Pr 37
-BN.PF.E,Brookfld Corp. Pr 38
-BN.PF.F,Brookfld Corp Pr 40
-BN.PF.G,Brookfld Corp. Pr 42
-BN.PF.I,Brookfld Corp. Pr 46
-BN.PF.J,Brookfld Corp. Pr 48
-BN.PF.M,Brookfield CoA PR54
-BN.PF.N,Brookfield Crp Sr 56
-BN.PR.B,Brookfld Corp Pr 2
-BN.PR.C,Brookfld Corp Pr 4
-BN.PR.K,Brookfld Corp Pr 13
-BN.PR.M,Brookfld Corp Pr 17
-BN.PR.N,Brookfld Corp Pr 18
-BN.PR.R,Brookfld Corp. Pr 24
-BN.PR.T,Brookfld Corp. Pr 26
-BN.PR.X,Brookfld Corp. Pr 28
-BN.PR.Z,Brookfld Corp. Pr 30
+BNCC,Brookfield Canada Cr
+BNPR.PF.A,Brookfld Corp. Pr 32
+BNPR.PF.B,Brookfld Corp. Pr 34
+BNPR.PF.C,Brookfld Corp. Pr 36
+BNPR.PF.D,Brookfld Corp. Pr 37
+BNPR.PF.E,Brookfld Corp. Pr 38
+BNPR.PF.F,Brookfld Corp Pr 40
+BNPR.PF.G,Brookfld Corp. Pr 42
+BNPR.PF.I,Brookfld Corp. Pr 46
+BNPR.PF.J,Brookfld Corp. Pr 48
+BNPR.PF.M,Brookfield CoA PR54
+BNPR.PF.N,Brookfield Crp Sr 56
+BNPR.PR.B,Brookfld Corp Pr 2
+BNPR.PR.C,Brookfld Corp Pr 4
+BNPR.PR.K,Brookfld Corp Pr 13
+BNPR.PR.M,Brookfld Corp Pr 17
+BNPR.PR.N,Brookfld Corp Pr 18
+BNPR.PR.R,Brookfld Corp. Pr 24
+BNPR.PR.T,Brookfld Corp. Pr 26
+BNPR.PR.X,Brookfld Corp. Pr 28
+BNPR.PR.Z,Brookfld Corp. Pr 30
+BN,Brookfield CoLTD ALV
 BGI.UN,Brkfld GlbInfras Sec
 BILP.PR.A,Brookfld infra LP
 BIP,Brookfield Infa Par
-BIP.PR.E,Brookfield InfrasPr9
-BIP.PR.F,Brookfield InfraPr11
 BIPF.PR.E,Brookfield InfrasPr9
 BIPF.PR.F,Brookfield InfraPr11
 BPO.PR.A,Brookfld Office PrAA
@@ -569,7 +569,6 @@ BRF.PR.B,Brookfld Renew Pr 2
 BRF.PR.C,Brookfld Renew Pr 3
 BRF.PR.E,Brookfld Renew Pr 5
 BRF.PR.F,Brookfld Renew Pr 6
-BNT,Brookfld Wlth SolLtd
 DOO,BRP Inc. SV
 BSRT.UN,BSR REIT Invest Un
 BTB.DB.I,BTB ReEst I 7.25 Deb
@@ -960,16 +959,20 @@ DAMG.U,Desjard AbReGl Hg US
 DACU,Desj Act Can Bd Univ
 DMEU,Des Amer Eq Idx Etf
 DMID,Desjardins Ame MiCaE
+DJBL,Desjardins Blncd ETF
 DCBC,DesCad CrpBnd IdxEtf
 DMEC,Des Cad Eq Idx Etf
 DACL,Desj Cdn Equity Ldr
 DCP,Desjardins Cdn Pref
 DCS,Desjardins CdnST Bnd
 DCU,DesjardinCA UnivBnd
+DJCN,Desjardins Cons ETF
 DMEE,Desjrdn EmMaEqIn ETF
+DJEQ,Desjardins Equity E
 DGGB,Desj Glb Gov Bnd Ind
 DGLM,Desjardins GlbMa ETF
 DAGL,Desj Glbl Opps ETF
+DJGR,Desjardins Growth E
 DMEI,Des Int Eq Index Etf
 DANC,Desjardins MktNe UHN
 DANC.U,Desjardn MktNe Hd US
@@ -984,6 +987,7 @@ DRFU,DesjardnRI Mf AmEq E
 DRFC,DesjardnsRI MfCA Eq
 DRFE,DesjrdnRI Mf EmgMkEq
 DRFD,DesjardinsRI Mf Itnl
+DUHY,Desjardins US H Y B
 DUIG,Dej US InvGr C B I E
 DXT,Dexterra Group Inc
 DRT,DIRTT Env Solution J
@@ -1420,8 +1424,8 @@ AGGX,Glbl X Cdn Uni BD In
 HSAV,GblX CshMaxShare Cls
 CHQQ,GlbX ChnHangSnTechIn
 HCON,GblX Cosv Ast Aloc E
+COPX,GblX Copper Min Ind
 CPCC,Glbl X Cop Pro E CC
-COPP,GblX Copper Ppd InxA
 HUC,Glbl X CrudOil ETF
 SHLD,Global X Def Tech Id
 HXEM,GblX EmergMkt EqIdx
@@ -1444,7 +1448,7 @@ BKCC,GblX EqlWt Cn BnkCv
 HEWB,GblX EqlWgtCaBnk Inx
 HBNK,GblX EqWgtBanksIdx E
 MART,Global X EWC GSI ETF
-SAFE,Global X EWC InI ETF
+SAFE,Global X Eq W CL I I
 NRGY,Global X EWC OGI ETF
 PPLN,GblX EqlW CadPI ETF
 HCRE,GblX EqlWgtCA REIT
@@ -1472,7 +1476,7 @@ HXDM.U,GblX IntlDivMktEqUS
 KORX,Glbl X Kor KOSPI 200
 KORX.U,Glbl X KorKOSPI200 U
 HLPR,GblX LadrdCA PrShInx
-HLIT,GblX LithiumProd Inx
+LITX,GblX Lith Bat Tch In
 PAYL,Global X LT GBPY ETF
 LPAY,GblX LTrmUS Trea Prm
 LPAY.U,GblX LTrmUS TreaprUS
@@ -1491,8 +1495,8 @@ HUN,Glbl X NatrlGasETF
 NVDP,Glbl X NVDA PwrStk
 NYSX,Global X NYSE100 I E
 NYSX.U,Global X NYSE100 I E
-RBOT,GblX Robotics&AI Ind
-RBOT.U,GblX Robot&AI Inx US
+BOTZ,GblX Robotics&AI Ind
+BOTZ.U,GblX Robot&AI In US
 HSH,GblX SP500CAHegd Inx
 USCC,GblX SP500 Cov Cal E
 USCC.U,GblX SP500 CvCal E U
@@ -1523,7 +1527,7 @@ TOKN,GlblX TkzEco Idx ETF
 PAVE,Glbl X US Infr Dev C
 PAVE.U,Glbl X US Infr Dev U
 URCC,Glbl X Uranium CC E
-HURA,GblX Uranium Inx E A
+URA,GblX Uranium Inx E A
 HTB,GblX US7-10TreasBd
 HTB.U,GblX US7-10TreaBdUS
 DLR,GblX US$ Cur A Un E
@@ -1978,7 +1982,6 @@ ISO,IsoEnergy Ltd.
 IE,Ivanhoe Electric J
 IVN,Ivanhoe Mines Cl A J
 JAG,Jaguar Mining Inc. J
-JWEL,Jamieson Wellness
 JFS.UN,JFT Strategies A Un
 JNJ,J&J CDR CAN Hgd
 JOY,Journey Energy Inc.
@@ -2311,6 +2314,7 @@ NEO,Neo Perform Material
 NSTL,Nestle CDR CAD Hedg
 NFLX,Netflix CDR Hgd
 AIAI,NetraMark Hlding Inc
+NAU,NevGold Corp
 NFGC,New Found Gold Corp
 NUAG,New Pacific Metals J
 NXE,NexGen Energy Ltd. J
@@ -2348,6 +2352,10 @@ NNRG.U,Ninepoint En Fd USF
 NRGI,Ninept Energy Inc Fd
 EDHI,Ninepoint Enh Aer DH
 ECHI,Np Enh Cd HighSh ETF
+EUHI,Ninepoint En Cd U HS
+EPHI,Ninepoint EhGlC P HS
+EQHI,Ninepoint En Gl T HS
+EBHI,Ninepoint En US B HS
 USHI,Ninepoint Enh USEqHS
 EGHI,Ninepoint Gl AIO HiS
 INFR,Ninepoint Glbl Infra
@@ -2380,7 +2388,6 @@ NOC,Northrp Grmn CDR Hdg
 NSTR,Northstar Erth Spc E
 NRR.UN,Northview Res REIT A
 NOU,Nouveau Mond Gra Inc
-NG,NovaGold Resources J
 NVS,Novartis CDR CAD Hed
 NOVO,Novo NordiskCDR CAHg
 NVO,Novo Resources J
@@ -3040,6 +3047,7 @@ VEF,Vangrd Dev US CA-heg
 VA,Vanguard Dev AsiaPac
 VE,Vanguard FTSE Dev EU
 VIDY,VanguardFTSE NADivYl
+VEM,Vanguard FTSE EM A C
 VEE,Vanguard FTSEEmrgMkt
 VXC,Vanguard FTSEGlobeCA
 VCOR,Vang Glb CorePlus B
