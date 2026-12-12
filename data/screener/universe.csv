@@ -114,7 +114,6 @@ ARN,Asarian Energy Ltd
 ASML,ASML CDR CAD Hedged
 ACO.X,ATCO Ltd. Cl I NV
 ATX,Atex Resources Inc
-ATH,Athabasca Oil Corp
 ATRL,AtkinsRealis GrpInc
 AI,Atrium Mtg Invest
 AI.DB.F,Atrium Mtg Inv 5% Db
@@ -1425,6 +1424,7 @@ HSAV,GblX CshMaxShare Cls
 CHQQ,GlbX ChnHangSnTechIn
 HCON,GblX Cosv Ast Aloc E
 COPX,GblX Copper Min Ind
+COPX.U,Global X Cop Min I U
 CPCC,Glbl X Cop Pro E CC
 HUC,Glbl X CrudOil ETF
 SHLD,Global X Def Tech Id
@@ -1528,6 +1528,7 @@ PAVE,Glbl X US Infr Dev C
 PAVE.U,Glbl X US Infr Dev U
 URCC,Glbl X Uranium CC E
 URA,GblX Uranium Inx E A
+URA.U,Global X Uran Ind U
 HTB,GblX US7-10TreasBd
 HTB.U,GblX US7-10TreaBdUS
 DLR,GblX US$ Cur A Un E
